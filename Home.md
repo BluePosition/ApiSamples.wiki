@@ -5,7 +5,7 @@ In this tutorial we will show you the steps required to put the pieces together 
 ####Required steps
 - Create an account on the [TDC BluePosition Developer Portal](https://developer.cloud.mobileservices.dk/)
 - Subscribe to the [Public APIs](https://developer.cloud.mobileservices.dk/Products/563340fefd31141114ff8e64) and wait for approval
-- Get the Ocp-Apim-Subscription-Key by browsing to one of the APIs and click 'Try it'. This key is needed as a header element in all API requests. You can see examples on the [TDC BluePosition Developer Portal](https://developer.cloud.mobileservices.dk/) under one of the APIs
+- Get the Ocp-Apim-Subscription-Key by going to [your profile page](https://developer.cloud.mobileservices.dk/developer). This key is needed as a header element in all API requests.
 - Clone the repository using this url: <https://github.com/BluePosition/ApiSamples.git>
 
 ###Issues and feedback
