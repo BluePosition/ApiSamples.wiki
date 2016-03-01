@@ -8,6 +8,8 @@ In this tutorial we will show you the steps required to put the pieces together 
 - Get the Ocp-Apim-Subscription-Key by going to [your profile page](https://developer.cloud.mobileservices.dk/developer). This key is needed as a header element in all API requests.
 - Clone the repository using this url: <https://github.com/BluePosition/ApiSamples.git>
 
+See the [API Reference](/BluePosition/ApiSamples/wiki/API-Reference) for details about how to query the APIs.
+
 ###Issues and feedback
 Please use the tag BlueCloudApi on [Stack Overflow](http://stackoverflow.com/) if you have any problems with the APIs.
 Please use the [Github Repo Issues tab](https://github.com/BluePosition/ApiSamples/issues) if you stumble upon an issue with the API samples. 
